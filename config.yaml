@@ -1,0 +1,17 @@
+sources:
+  builtin_web:
+    enabled: true
+    max_results: 10
+  duckduckgo:
+    enabled: true
+    max_results: 10
+    endpoint: "https://duckduckgo.com/html/"
+  chrome_google:
+    enabled: true
+    max_results: 10
+    endpoint: "https://www.google.com/search"
+
+behavior:
+  run_enabled_sources_in_parallel: true
+  verify_strongest_sources_directly: true
+  mention_source_discrepancies: "when_relevant"

@@ -1,0 +1,3 @@
+display_name: Better Web Search
+short_description: Parallel multi-source web search.
+default_prompt: Read config.yaml, search in parallel with enabled sources, merge and deduplicate results, verify sources directly, and label source quality.
